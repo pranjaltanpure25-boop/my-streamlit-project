@@ -1,0 +1,4 @@
+Strategy,Customers Selected,Average True Uplift,Expected Incremental Renewals
+Random,250,0.02977398612195794,7.443496530489485
+Churn-based,250,0.03335953376680804,8.339883441702009
+Uplift-based,250,0.029904085644190816,7.476021411047704
